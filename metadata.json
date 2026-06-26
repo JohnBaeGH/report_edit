@@ -1,0 +1,6 @@
+{
+  "name": "보고서 금지어 및 논리 교정기",
+  "description": "회사 보고서의 모호한 금지어와 표현을 감지해 수정을 제안하고, AI 분석을 통해 논리 오류를 완벽하게 개선해 주는 스마트 교정기입니다. 사장님 분노 게이지와 재미있는 시각적 효과로 긴장감 넘치는 문장 교정을 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
